@@ -1,0 +1,160 @@
+src/.streamlit/secrets.toml
+src/runs
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.virtualenv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+jupyter_notebook_config.py
+
+# VSCode
+.vscode/
+
+# Modeling
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.onnx
+*.pt
+*.pth
+*.model
+!models/trained/best.pt
+!models/production/best.pt
+checkpoints/
+/runs/
+wandb/
+mlruns/
+
+# Local notes
+local/google-drive-sharing.md
+
+# Data files
+*.parquet
+*.feather
+*.db
+
+# Images and PDFs
+outputs/
+results/
+predictions/
+*.pdf
+
+# Logs
+logs/
+*.log
+*.log.*
+tensorboard/
+*.tfevents.*
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+coverage.xml
+*.cover
+.cache
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Docker
+*.dockerignore
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# AI/Coding Agents
+.aider*
+.claude/
+.cursor/
+.continue/
+.codeium/
+.copilot/
+.tabnine/
+.github-copilot/
+agent_workspace/
+agent_logs/
+ai_context/
+.ai/
+.codex/
+.anthropic/
+.openai/
+.kiro/
+*claude*
+
+# Project-specific ignores
+# Keep .env.example files
+!.env.example
+!**/.env.example
+
+# Model artifacts directory (compressed runs)
+models/artifacts/*.tar.gz
+models/artifacts/*.zip
+
+# Keep only README and .gitkeep in empty directories
+!models/artifacts/.gitkeep
+
+# Training output
+data/output/
+
+# Notebook outputs
+notebooks/*.html
+notebooks/*.pdf
+
+# Keep dataset README
+!data/raw/rvl-cdip-invoice/README.md
+
+*png*
+*log
+*jpg
+
+# Large files
+transfer_model.tar.gz
+*.tar.gz
+notebooks/yolo_experiments_analysis.ipynb
+
+# Text files (but keep requirements and packages)
+*.txt
+!requirements*.txt
+!packages.txt
